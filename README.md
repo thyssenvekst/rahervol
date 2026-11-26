@@ -24,7 +24,7 @@ Inhalte liegen in `_quellen/seiten/*.html`, Kopf, Navigation und Fuß in `_quell
 ## Technik
 
 - Keine Cookies, kein Tracking, keine externen Dienste oder CDNs. Karten nur als Link zu OpenStreetMap.
-- Schriften lokal: Bodoni Moda und Hanken Grotesk (SIL Open Font License 1.1, über `@fontsource-variable`).
+- Schriften lokal: Literata und Hanken Grotesk (SIL Open Font License 1.1, über `@fontsource-variable`).
 - GSAP 3.12.5 mit ScrollTrigger lokal unter `assets/js/lib/` (GreenSock Standard License). Animationen respektieren „Bewegung reduzieren“; ohne JavaScript ist alles sichtbar.
 
 ## Bilder
